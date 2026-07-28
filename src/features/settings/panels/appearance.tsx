@@ -107,6 +107,22 @@ const COLOR_THEME_OPTIONS: readonly ColorThemeOption[] = [
 		lightBg: "oklch(0.92 0.04 90)",
 		lightAccent: "oklch(0.45 0.18 330)",
 	},
+	{
+		id: "linear",
+		label: "linear",
+		bg: "oklch(0.56 0.16 277)",
+		accent: "oklch(0.16 0.01 268)",
+		lightBg: "oklch(0.88 0.06 277)",
+		lightAccent: "oklch(0.53 0.16 277)",
+	},
+	{
+		id: "vercel",
+		label: "vercel",
+		bg: "oklch(0.98 0 0)",
+		accent: "oklch(0.10 0 0)",
+		lightBg: "oklch(0.97 0 0)",
+		lightAccent: "oklch(0.16 0 0)",
+	},
 ];
 
 function ThemeSwatch({

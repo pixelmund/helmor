@@ -1596,6 +1596,7 @@
 	"validating": "正在验证…",
 	"validatingApiKey": "正在验证 API key",
 	"veDownloadedYourselfCuratedModelsAbove": "你自行下载的模型。上方精选模型优先级更高；清空此字段即可切回选择器。",
+	"vercel": "Vercel",
 	"versionHasBeenDownloadedReadyInstall": "{version} 已下载，准备安装。",
 	"vertexAuthKeychain": "macOS 钥匙串",
 	"vertexAuthKeychainHint": "运行时从钥匙串读取，不存入 Helmor。",
