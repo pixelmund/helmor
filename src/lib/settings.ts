@@ -20,7 +20,9 @@ export type ColorTheme =
 	| "aubergine"
 	| "hoth"
 	| "choco-mint"
-	| "banana";
+	| "banana"
+	| "linear"
+	| "vercel";
 
 /** Behavior when submitting a message while the agent is still responding.
  *  - `steer`: inject into the active turn (provider-native mid-turn steer).
@@ -533,6 +535,8 @@ export const VALID_COLOR_THEMES: readonly ColorTheme[] = [
 	"hoth",
 	"choco-mint",
 	"banana",
+	"linear",
+	"vercel",
 ];
 
 // Synchronous theme read for flash-free splash boot. The full settings
